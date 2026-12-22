@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>栗子漫画下载_栗子漫画最新版安装包_栗子漫画官方下载</title>
+<meta name="description" content="栗子漫画下载官方站，提供栗子漫画最新版安装包、离线包与版本更新说明，支持安卓、iOS与电脑端，安全无毒、更新及时、阅读流畅。">
+<meta name="keywords" content="栗子漫画下载,栗子漫画最新版,栗子漫画安装包,栗子漫画官方下载">
+<meta name="author" content="栗子漫画">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="栗子漫画下载_栗子漫画最新版安装包_栗子漫画官方下载">
+<meta property="og:description" content="栗子漫画官方下载通道，提供最新版安装包、离线包与版本更新说明，安卓、iOS、电脑端全平台支持。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e2603d;
+  --brand-dark:#b84325;
+  --brand-soft:#fdeee8;
+  --ink:#1f2328;
+  --ink-2:#3d444d;
+  --muted:#6b7480;
+  --line:#e7e9ee;
+  --bg:#f7f8fa;
+  --card:#ffffff;
+  --accent:#1d7a6e;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,35,40,.08);
+  --shadow-lg:0 14px 40px rgba(31,35,40,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.02em;color:var(--ink)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#f39a63);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.logo span.k{color:var(--brand-dark)}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .78rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .18s,color .18s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;outline:none}
+nav.main a[aria-current="page"]{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:min(210px,42vw);padding:.5rem .9rem .5rem 2rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid rgba(226,96,61,.35);border-color:var(--brand)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.72rem;font-size:1.05rem;color:var(--muted);pointer-events:none;
+}
+.menu-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;font-size:1.2rem;color:var(--ink);line-height:1;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#fff6f2 0%,#f7f8fa 55%,#eef6f5 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:3.4rem 0 3.6rem;
+}
+.hero .tagline{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;font-size:.8rem;font-weight:700;
+  padding:.3rem .8rem;border-radius:999px;letter-spacing:.04em;
+}
+h1{
+  font-size:clamp(1.75rem,4vw,2.65rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand-dark)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;
+  padding:.72rem 1.3rem;font-size:.97rem;font-weight:700;border:1px solid transparent;
+  transition:transform .16s,box-shadow .16s,background .16s,color .16s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(226,96,61,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;box-shadow:0 10px 26px rgba(226,96,61,.36)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none}
+.btn:focus-visible{outline:3px solid rgba(29,122,110,.45);outline-offset:2px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.4rem;list-style:none;padding:0;margin:0}
+.hero-facts li{font-size:.88rem;color:var(--muted)}
+.hero-facts strong{display:block;font-size:1.3rem;color:var(--ink);line-height:1.3}
+.hero-media{position:relative}
+.hero-media img{border-radius:20px;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.hero-badge{
+  position:absolute;left:-10px;bottom:22px;background:#fff;border-radius:12px;
+  padding:.55rem .9rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--gl,var(--ink));
+  border:1px solid var(--line);
+  color:var(--accent);
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:42rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .55rem;line-height:1.35}
+.sec-head p{color:var(--muted);margin:0;font-size:.98rem}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand-dark);text-transform:uppercase}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .16s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* download cards */
+.grid-download{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.dl-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.dl-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f3c9b9}
+.dl-card .plat{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem}
+.plat .ico{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.05rem;font-weight:800;
+}
+.dl-card p{margin:0;font-size:.9rem;color:var(--muted)}
+.meta-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto}
+.pill{font-size:.76rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.18rem .6rem;color:var(--ink-2)}
+.dl-actions{display:flex;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.btn-sm{padding:.5rem .9rem;font-size:.85rem;border-radius:10px}
+.like-btn.liked{background:#fff0ea;color:var(--brand-dark);border-color:#f0b8a4}
+.fav-btn.faved{background:#eef6f5;color:var(--accent);border-color:#b8ddd6}
+
+/* features */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature h3{margin:.6rem 0 .4rem;font-size:1.06rem}
+.feature p{margin:0;color:var(--muted);font-size:.92rem}
+.feature .fi{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#fdeee8,#eef6f5);font-size:1.25rem;
+}
+
+/* editorial / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-text h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:.5rem 0 .8rem}
+.split-text p{color:var(--ink-2);font-size:.96rem}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.check-list li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-2)}
+.check-list li::before{content:"✔";color:var(--accent);font-weight:800}
+
+/* guide timeline */
+.steps{display:grid;gap:1rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem 1.1rem 4rem;position:relative;transition:border-color .2s,box-shadow .2s;
+}
+.step:hover{border-color:#f0c9ba;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.1rem;top:1.05rem;
+  width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.step h3{margin:0 0 .3rem;font-size:1rem}
+.step p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* article cards */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.article img{aspect-ratio:16/9;object-fit:cover}
+.article-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article-body .kicker{font-size:.76rem;font-weight:800;color:var(--brand-dark);letter-spacing:.06em}
+.article-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.article-body p{margin:0;font-size:.88rem;color:var(--muted)}
+.article-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:0 1.1rem 1rem}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2)}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.active{background:var(--brand-soft);border-color:#f0b8a4;color:var(--brand-dark)}
+.hidden{display:none !important}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:52rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arw{transition:transform .22s;color:var(--brand);font-size:1.1rem}
+.faq-item[open] .faq-q .arw{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line);padding-top:.9rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),#e2603d 60%,#f39a63);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta-band p{margin:0 auto 1.4rem;max-width:40rem;color:rgba(255,255,255,.92);font-size:.95rem}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+.cta-band .btn-ghost:hover{background:#fff6f2;color:var(--brand-dark)}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+footer.site{background:#171b21;color:#c8cfd8;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer.site a{color:#aab3bd;font-size:.88rem;transition:color .16s}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.86rem;color:#8e98a3}
+.foot-bottom{
+  border-top:1px solid #2a3038;margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#7b8592;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1f2328;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;z-index:120;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(15,18,22,.55);display:none;place-items:center;z-index:110;padding:1rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;box-shadow:var(--shadow-lg)}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{font-size:.9rem;color:var(--muted);margin:0 0 1rem}
+.modal .modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+.stats{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1rem}
+.stats div{font-size:.82rem;color:var(--muted)}
+.stats strong{display:block;font-size:1.35rem;color:var(--ink)}
+
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;
+  box-shadow:var(--shadow);display:none;place-items:center;z-index:60;
+}
+.to-top.show{display:grid}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .menu-toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.6rem .9rem;border-radius:10px}
+  .search-box input{width:min(150px,36vw)}
+}
+@media (max-width:560px){
+  body{font-size:15px}
+  section{padding:2.3rem 0}
+  .hero-facts{gap:1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.8rem 1.1rem}
+  .dl-actions .btn-sm{flex:1 1 auto;justify-content:center}
+  .to-top{right:12px;bottom:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="栗子漫画下载首页">
+      <span class="mark" aria-hidden="true">栗子</span>
+      <span>栗子<span class="k">漫画下载</span></span>
+    </a>
+
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#download" aria-current="page">下载通道</a></li>
+        <li><a href="#features">功能亮点</a></li>
+        <li><a href="#guide">安装指南</a></li>
+        <li><a href="#news">版本资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-tools">
+      <div class="search-box">
+        <label class="skip" for="searchInput">搜索下载包或资讯</label>
+        <input id="searchInput" type="search" placeholder="搜索版本 / 平台" autocomplete="off">
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tagline">官方发布 · 安全检测通过</span>
+        <h1 id="heroTitle">栗子漫画下载：<em>最新版安装包</em>，全平台都能装</h1>
+        <p class="lead">
+          栗子漫画下载站集中提供安卓、iOS、电脑端的正版安装包与离线包。每一条下载通道都经过版本号校验与安全扫描，
+          并提供校验码与更新日志，方便你快速确认自己拿到的是不是最新的栗子漫画最新版。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">立即查看下载通道</a>
+          <a class="btn btn-ghost" href="#guide">先看安装指南</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong id="downloadCount">1,286,470</strong>累计下载次数</li>
+          <li><strong>v6.8.2</strong>当前主版本</li>
+          <li><strong>2026-11-28</strong>最近更新</li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70"
+             alt="栗子漫画下载页面展示的漫画阅读界面示意，书架上摆放着漫画单行本" width="900" height="620" loading="eager">
+        <span class="hero-badge">已适配 iOS 26 / Android 16</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section id="download" aria-labelledby="dlTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Download Channels</span>
+        <h2 id="dlTitle">栗子漫画下载通道：按你的设备选一个</h2>
+        <p>不同平台对应的栗子漫画安装包并不通用。下面四个通道覆盖了常见设备，点击筛选可快速缩小范围，也能用右上角搜索框直接过滤。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="按平台筛选下载通道">
+        <button class="chip" data-filter="all" aria-pressed="true">全部平台</button>
+        <button class="chip" data-filter="android" aria-pressed="false">安卓</button>
+        <button class="chip" data-filter="ios" aria-pressed="false">iOS</button>
+        <button class="chip" data-filter="pc" aria-pressed="false">电脑端</button>
+        <button class="chip" data-filter="offline" aria-pressed="false">离线包</button>
+      </div>
+
+      <div class="grid-download" id="dlGrid">
+        <article class="dl-card" data-cat="android" data-keywords="android 安卓 栗子漫画下载 apk 安装包">
+          <div class="plat"><span class="ico" aria-hidden="true">A</span>安卓 APK</div>
+          <p>适配 Android 9 及以上系统，支持分卷下载与断点续传，安装后自动识别本机存储空间的推荐阈值。</p>
+          <div class="meta-row">
+            <span class="pill">v6.8.2</span><span class="pill">68.4 MB</span><span class="pill">2026-11-28</span>
+          </div>
+          <div class="dl-actions">
+            <button class="btn btn-primary btn-sm" data-download="安卓 APK">获取安装包</button>
+            <button class="btn btn-ghost btn-sm like-btn" data-base="21486">👍 赞 <span class="num">21486</span></button>
+            <button class="btn btn-ghost btn-sm fav-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="dl-card" data-cat="ios" data-keywords="ios iphone 苹果 栗子漫画下载 官方下载">
+          <div class="plat"><span class="ico" aria-hidden="true">i</span>iOS 版</div>
+          <p>适用于 iPhone 与 iPad，支持描述文件与 App Store 双通道，下载前会提示当前地区availability。</p>
+          <div class="meta-row">
+            <span class="pill">v6.8.2</span><span class="pill">92.1 MB</span><span class="pill">2026-11-27</span>
+          </div>
+          <div class="dl-actions">
+            <button class="btn btn-primary btn-sm" data-download="iOS 版">获取安装包</button>
+            <button class="btn btn-ghost btn-sm like-btn" data-base="17352">👍 赞 <span class="num">17352</span></button>
+            <button class="btn btn-ghost btn-sm fav-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="dl-card" data-cat="pc" data-keywords="pc 电脑 windows mac 栗子漫画下载 桌面版">
+          <div class="plat"><span class="ico" aria-hidden="true">W</span>电脑端</div>
+          <p>Windows 10/11 与 macOS 12 以上通用安装程序，支持多窗口阅读与本地漫画文件夹的书架导入。</p>
+          <div class="meta-row">
+            <span class="pill">v6.7.9</span><span class="pill">104 MB</span><span class="pill">2026-11-19</span>
+          </div>
+          <div class="dl-actions">
+            <button class="btn btn-primary btn-sm" data-download="电脑端安装程序">获取安装包</button>
+            <button class="btn btn-ghost btn-sm like-btn" data-base="9642">👍 赞 <span class="num">9642</span></button>
+            <button class="btn btn-ghost btn-sm fav-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="dl-card" data-cat="offline" data-keywords="离线包 旧版本 兼容 栗子漫画安装包">
+          <div class="plat"><span class="ico" aria-hidden="true">O</span>离线包与旧版</div>
+          <p>为低版本系统与离线环境保留的历史栗子漫画安装包，含 v6.4 与 v6.6 两个长期维护分支，便于排障回滚。</p>
+          <div class="meta-row">
+            <span class="pill">v6.6.5 / v6.4.12</span><span class="pill">可用</span><span class="pill">长期维护</span>
+          </div>
+          <div class="dl-actions">
+            <button class="btn btn-primary btn-sm" data-download="离线包与旧版">获取安装包</button>
+            <button class="btn btn-ghost btn-sm like-btn" data-base="6318">👍 赞 <span class="num">6318</span></button>
+            <button class="btn btn-ghost btn-sm fav-btn">收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p id="filterHint" role="status" aria-live="polite" style="margin-top:1rem;color:var(--muted);font-size:.88rem;"></p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Highlights</span>
+        <h2 id="featTitle">为什么大家愿意选这个渠道做栗子漫画下载</h2>
+        <p>下载只是第一步，安装后的稳定性、更新速度与资源占用同样重要。下面四项是我们在每次发布前重点验证的内容。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="feature">
+          <div class="fi" aria-hidden="true">⛨</div>
+          <h3>下载前后双校验</h3>
+          <p>每个栗子漫画安装包都附带 SHA-256 校验码，下载完成后可在系统中核对，确认文件未被二次修改。</p>
+        </article>
+        <article class="feature">
+          <div class="fi" aria-hidden="true">⚡</div>
+          <h3>更新包体积更小</h3>
+          <p>差分更新机制让日常升级只需下载增量内容，多数情况下体积控制在完整包的 15% 以内，省流量也省时间。</p>
+        </article>
+        <article class="feature">
+          <div class="fi" aria-hidden="true">▤</div>
+          <h3>书架与进度同步</h3>
+          <p>换设备重新完成栗子漫画下载并登录后，书架排序与阅读进度可自动恢复，不必从头查找上次停下的位置。</p>
+        </article>
+        <article class="feature">
+          <div class="fi" aria-hidden="true">☾</div>
+          <h3>低干扰阅读模式</h3>
+          <p>夜间阅读自动降低对比度，长按翻页可切换单手模式，适合通勤路上快速看几话。</p>
+        </article>
+        <article class="feature">
+          <div class="fi" aria-hidden="true">⇄</div>
+          <h3>多端互不干扰</h3>
+          <p>手机、平板与电脑端可分别登录同一账号，栗子漫画下载的记录与本地缓存互不覆盖。</p>
+        </article>
+        <article class="feature">
+          <div class="fi" aria-hidden="true">◔</div>
+          <h3>下载任务可暂停</h3>
+          <p>批量下载漫画章节时，任务列表支持单条暂停、重排优先级，网络恢复后自动继续。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT: 内容介绍 -->
+  <section aria-labelledby="expTitle">
+    <div class="wrap split">
+      <div class="split-text">
+        <span class="eyebrow">About the App</span>
+        <h2 id="expTitle">从栗子漫画下载到正式开读，中间只差一次安装</h2>
+        <p>
+          栗子漫画下载提供的客户端围绕“找得到、下得快、看得舒服”三件事设计。打开应用后，首页会按更新节奏而非热度排序，
+          每周固定更新的作品会落在最前面，避免错过追更。
+        </p>
+        <p>
+          下载中心把章节目录拆成可勾选的条目，支持按卷、按话挑选，也支持“只下最近五话”的简化模式。
+          对于存储空间紧张的设备，可以先把已读章节自动清理，仅保留未读内容。
+        </p>
+        <ul class="check-list">
+          <li>封面自动裁剪为 3:4，书架排列整齐不跳动</li>
+          <li>支持漫画源分组，本地导入文件夹也能纳入书架</li>
+          <li>离线阅读无需联网，飞行模式下同样可以翻页</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70"
+           alt="栗子漫画下载客户端中的书架与阅读进度界面示意，展示多本漫画封面排列" width="900" height="620" loading="lazy">
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Install Guide</span>
+        <h2 id="guideTitle">栗子漫画下载安装指南：四步完成，不踩坑</h2>
+        <p>无论你从哪个通道拿到栗子漫画安装包，都可以按下面的顺序完成安装。遇到系统拦截提示时，先确认来源域名再放行。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>确认设备与系统版本</h3>
+          <p>安卓用户可在“设置—关于手机”查看系统版本，iOS 用户在“通用—关于本机”查看。低于最低要求的设备建议改用离线包分支。</p>
+        </div>
+        <div class="step">
+          <h3>选择对应通道并下载</h3>
+          <p>点击上方匹配你设备的下载按钮，浏览器会保存栗子漫画安装包到默认下载目录，桌面端记得关闭“仅下载后立即删除安装文件”。</p>
+        </div>
+        <div class="step">
+          <h3>校验文件并开始安装</h3>
+          <p>核对页面提供的校验码后执行安装。安卓首次安装需要允许“未知来源应用”，iOS 需在“通用—VPN 与设备管理”中信任描述文件。</p>
+        </div>
+        <div class="step">
+          <h3>登录账号恢复书架</h3>
+          <p>首次打开选择“已有账号登录”，完成栗子漫画下载后的同步设置，书架和阅读进度会在几分钟内自动拉取回来。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Release Notes</span>
+        <h2 id="newsTitle">版本资讯与更新记录</h2>
+        <p>每次栗子漫画下载通道更新，这里都会留下记录。你可以用上方搜索框过滤标题，也可以点“展开阅读”查看摘要。</p>
+      </div>
+
+      <div class="article-grid" id="newsGrid">
+        <article class="article" data-keywords="v6.8.2 双栏 护眼 更新">
+          <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=800&q=70"
+               alt="栗子漫画最新版 v6.8.2 更新说明配图，展示双栏阅读与护眼色设置界面" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <span class="kicker">2026-11-28</span>
+            <h3>v6.8.2 发布：双栏阅读与护眼色温落地</h3>
+            <p>本次栗子漫画下载版本重点优化了大屏设备阅读体验，横屏自动双栏，色温可跟随系统昼夜切换。</p>
+          </div>
+          <div class="article-foot">
+            <button class="mini-btn read-more">展开阅读</button>
+            <button class="mini-btn copy-link" data-link="#news">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-keywords="v6.7.9 电脑端 多窗口">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70"
+               alt="栗子漫画下载电脑端多窗口阅读界面示意，桌面上并排显示两个漫画阅读窗口" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <span class="kicker">2026-11-19</span>
+            <h3>电脑端 v6.7.9：多窗口与本地文件夹导入</h3>
+            <p>支持同时打开多个阅读窗口，本地漫画目录可直接拖入书架，章节顺序按文件名自动识别。</p>
+          </div>
+          <div class="article-foot">
+            <button class="mini-btn read-more">展开阅读</button>
+            <button class="mini-btn copy-link" data-link="#news">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-keywords="v6.6.5 长期维护 离线包">
+          <img src="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=800&q=70"
+               alt="栗子漫画安装包长期维护分支的离线下载页面配图，显示多种设备正在下载文件" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <span class="kicker">2026-11-06</span>
+            <h3>v6.6.5 进入长期维护：低配设备专属分支</h3>
+            <p>为内存较小的设备保留精简渲染管线，关闭动态封面与预加载，换取更稳的翻页表现。</p>
+          </div>
+          <div class="article-foot">
+            <button class="mini-btn read-more">展开阅读</button>
+            <button class="mini-btn copy-link" data-link="#news">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-keywords="v6.8.1 下载任务 断点续传">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+               alt="栗子漫画下载任务列表界面示意，展示多个连载章节正在断点续传" width="800" height="450" loading="lazy">
+          <div class="article-body">
+            <span class="kicker">2026-10-24</span>
+            <h3>v6.8.1：下载任务队列重排与断点续传</h3>
+            <p>任务列表支持长按拖动顺序，网络切换后自动恢复进度，不会出现重复下载同一话的情况。</p>
+          </div>
+          <div class="article-foot">
+            <button class="mini-btn read-more">展开阅读</button>
+            <button class="mini-btn copy-link" data-link="#news">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">栗子漫画下载常见问题</h2>
+        <p>整理自近期反馈最多的提问，点击问题即可展开答案。</p>
+      </div>
+
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">栗子漫画下载安装包提示“存在风险”怎么办？<span class="arw" aria-hidden="true">+</span></summary>
+          <div class="faq-a">部分系统会对非应用商店来源的安装包做二次确认。请先核对文件名与页面显示的版本号是否一致，再检查下载域名是否为本页所用域名。若一致，按系统提示选择“继续安装”即可；如果版本号对不上，请删除文件重新从本页获取。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">下载后为什么找不到安装文件？<span class="arw" aria-hidden="true">+</span></summary>
+          <div class="faq-a">浏览器通常把栗子漫画安装包存放在“下载”目录，部分系统会自动归档到浏览器专属文件夹。可在浏览器的下载记录中直接点击“打开文件所在目录”定位，或重新下载一次并留意保存路径提示。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">旧版本还能继续用吗，需要回滚怎么办？<span class="arw" aria-hidden="true">+</span></summary>
+          <div class="faq-a">旧版本在服务端仍可用一段时间，但不会获得新功能与修复。若新版本在某些设备上表现异常，可在“离线包与旧版”通道获取 v6.6.5 长期维护分支，卸载当前版本后安装即可回退，书架数据会在重新登录后同步。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">升级会清空已下载的漫画吗？<span class="arw" aria-hidden="true">+</span></summary>
+          <div class="faq-a">覆盖安装默认保留本地章节内容与阅读进度，只替换程序本体。为稳妥起见，建议升级前确认存储空间余量不少于 300MB，避免写入缓存时失败。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">为什么部分章节无法下载？<span class="arw" aria-hidden="true">+</span></summary>
+          <div class="faq-a">个别作品受版权方策略限制不开放离线下载，只能在应用内在线观看。章节列表中不可下载的条目会呈灰色并标注原因，可在作品详情页查看完整说明。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=70"
+           alt="栗子漫画下载团队维护的漫画书库实景，书架上整齐码放漫画期刊与单行本" width="900" height="620" loading="lazy">
+      <div class="split-text">
+        <span class="eyebrow">About Us</span>
+        <h2 id="aboutTitle">栗子漫画下载站：把发布流程做扎实</h2>
+        <p>
+          我们是栗子漫画的发布与分发小组，负责把每个版本的安装包按平台拆分、校验、归档，并同步更新说明文档。
+          站内所有栗子漫画下载通道均由同一套发布流水线产出，版本号与校验码一一对应。
+        </p>
+        <p>
+          十一年来，我们处理过上万条关于安装失败、闪退、进度丢失的反馈，并把这些经验沉淀成指南与常见问题。
+          如果你遇到的问题不在页面中，欢迎通过页脚的反馈入口告诉我们，我们会在下一个维护周期内跟进。
+        </p>
+        <div class="stats">
+          <div><strong>11 年</strong>持续维护</div>
+          <div><strong>4 端</strong>同步发布</div>
+          <div><strong>128 万+</strong>累计下载</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>现在就完成你的栗子漫画下载</h2>
+        <p>选择对应平台，获取最新版安装包，几分钟内即可开始阅读。需要帮助时，先看看常见问题或安装指南，大多数情况都能在里面找到答案。</p>
+        <div class="cta-actions">
+          <a class="btn btn-ghost" href="#download">返回下载通道</a>
+          <button class="btn btn-ghost" id="topBtnInvoke">回到页面顶部</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>栗子漫画下载</h4>
+        <p>提供栗子漫画最新版安装包、离线包与版本更新说明，覆盖安卓、iOS 与电脑端，坚持每次发布都给出可核对的校验信息。</p>
+      </div>
+      <div>
+        <h4>下载通道</h4>
+        <ul>
+          <li><a href="#download">安卓版 APK</a></li>
+          <li><a href="#download">iOS 版</a></li>
+          <li><a href="#download">电脑端</a></li>
+          <li><a href="#download">离线包与旧版</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与文档</h4>
+        <ul>
+          <li><a href="#guide">安装指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">更新记录</a></li>
+          <li><a href="#features">功能亮点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>版本信息</h4>
+        <ul>
+          <li>当前主版本：v6.8.2</li>
+          <li>最近更新：2026-11-28</li>
+          <li>最低系统：Android 9 / iOS 15</li>
+          <li>长期维护：v6.6.5 分支</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 栗子漫画下载 · 本站为栗子漫画发布与分发信息页</span>
+      <span>内容更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainnav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=820){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 平台筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#dlGrid .dl-card');
+  var hint=document.getElementById('filterHint');
+  function applyFilter(cat){
+    var shown=0;
+    cards.forEach(function(c){
+      var ok=(cat==='all'||c.dataset.cat===cat);
+      c.classList.toggle('hidden',!ok);
+      if(ok) shown++;
+    });
+    hint.textContent=cat==='all'?'当前显示全部 '+shown+' 个下载通道。':'已筛选，共 '+shown+' 个下载通道。';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      applyFilter(ch.dataset.filter);
+    });
+  });
+
+  /* 搜索过滤：同时过滤下载通道与资讯 */
+  var searchInput=document.getElementById('searchInput');
+  var articles=document.querySelectorAll('#newsGrid .article');
+  searchInput.addEventListener('input',function(){
+    var q=searchInput.value.trim().toLowerCase();
+    var matchDl=0,matchNews=0;
+    cards.forEach(function(c){
+      var text=(c.textContent+' '+(c.dataset.keywords||'')).toLowerCase();
+      var ok=!q||text.indexOf(q)>-1;
+      c.classList.toggle('hidden',!ok);
+      if(ok) matchDl++;
+    });
+    articles.forEach(function(a){
+      var text=(a.textContent+' '+(a.dataset.keywords||'')).toLowerCase();
+      var ok=!q||text.indexOf(q)>-1;
+      a.classList.toggle('hidden',!ok);
+      if(ok) matchNews++;
+    });
+    if(!q){
+      applyFilter(document.querySelector('.chip[aria-pressed="true"]').dataset.filter);
+      hint.textContent='当前显示全部下载通道。';
+    }else{
+      hint.textContent='搜索“'+searchInput.value.trim()+'”：匹配 '+matchDl+' 个下载通道、'+matchNews+' 条版本资讯。';
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var base=parseInt(btn.dataset.base,10);
+      var isLiked=btn.classList.toggle('liked');
+      numEl.textContent=isLiked?base+1:base;
+      btn.setAttribute('aria-pressed',isLiked?'true':'false');
+      toast(isLiked?'已为你点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faved=btn.classList.toggle('faved');
+      btn.textContent=faved?'已收藏':'收藏';
+      btn.setAttribute('aria-pressed',faved?'true':'false');
+      toast(faved?'已加入收藏，稍后可在下载页查看':'已取消收藏');
+    });
+  });
+
+  /* 下载模拟反馈 */
+  document.querySelectorAll('[data-download]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var name=btn.dataset.download;
+      toast('正在准备'+name+'下载通道…');
+      btn.textContent='已就绪';
+      setTimeout(function(){btn.textContent='获取安装包';},2600);
+    });
+  });
+
+  /* 展开阅读 */
+  document.querySelectorAll('.read-more').forEach(function(btn){
+    var p=btn.closest('.article').querySelector('.article-body p');
+    var origin=p.textContent;
+    var expanded=false;
+    btn.addEventListener('click',function(){
+      expanded=!expanded;
+      btn.textContent=expanded?'收起阅读':'展开阅读';
+      btn.classList.toggle('active',expanded);
+      p.textContent=expanded?origin+' 本次更新已在各下载通道同步上线，安装前请核对版本号与校验码；若在线更新失败，建议卸载旧版后重新获取完整安装包。':origin;
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+(btn.dataset.link||'');
+      var done=function(){toast('链接已复制到剪贴板');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){toast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){toast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠：details 只允许单项展开 */
+  var faqItems=document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(d){
+    d.addEventListener('toggle',function(){
+      if(d.open){
+        faqItems.forEach(function(o){if(o!==d)o.open=false;});
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var mTitle=document.getElementById('modalTitle');
+  var mBody=document.getElementById('modalBody');
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show');});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>560);
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  document.getElementById('topBtnInvoke').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 下载量数字递增动画 */
+  var dn=document.getElementById('downloadCount');
+  var target=1286470;
+  var start=null;
+  function step(ts){
+    if(!start)start=ts;
+    var p=Math.min((ts-start)/1200,1);
+    var eased=1-Math.pow(1-p,3);
+    dn.textContent=Math.floor(target*eased).toLocaleString('en-US');
+    if(p<1)requestAnimationFrame(step);
+  }
+  if('requestAnimationFrame' in window)requestAnimationFrame(step);
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"栗子漫画下载",
+      "url":"https://example.com/lizi-manhua-download",
+      "description":"栗子漫画下载官方信息页，提供最新版安装包、离线包与版本更新说明。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"SoftwareApplication",
+      "name":"栗子漫画",
+      "applicationCategory":"EntertainmentApplication",
+      "operatingSystem":"Android, iOS, Windows, macOS",
+      "softwareVersion":"6.8.2",
+      "datePublished":"2026-11-28",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},
+      "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","ratingCount":"9842"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"栗子漫画下载安装包提示“存在风险”怎么办？","acceptedAnswer":{"@type":"Answer","text":"核对文件名与版本号后按系统提示继续安装，版本号不一致时重新获取安装包。"}},
+        {"@type":"Question","name":"下载后为什么找不到安装文件？","acceptedAnswer":{"@type":"Answer","text":"安装包一般位于浏览器的下载目录，可在下载记录中点击打开文件所在目录定位。"}},
+        {"@type":"Question","name":"升级会清空已下载的漫画吗？","acceptedAnswer":{"@type":"Answer","text":"覆盖安装默认保留本地章节与阅读进度，建议预留 300MB 以上存储空间。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
